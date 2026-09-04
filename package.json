@@ -1,0 +1,13 @@
+{
+  "name": "trilium-ai-connect",
+  "version": "1.0.0",
+  "description": "Trilium AI Connect — notes/PKM tools: search notes, get/create/update/delete notes, content, attributes, branches, app info. Servio Protocol sidecar over the Trilium ETAPI.",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "keywords": ["trilium", "notes", "pkm", "knowledge-base", "ai", "mcp", "servio"],
+  "author": "Gold Technology",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/chgold/trilium-ai-connect.git" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+}
