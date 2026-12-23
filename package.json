@@ -1,13 +1,32 @@
 {
   "name": "trilium-ai-connect",
-  "version": "1.0.0",
-  "description": "Trilium AI Connect — notes/PKM tools: search notes, get/create/update/delete notes, content, attributes, branches, app info. Servio Protocol sidecar over the Trilium ETAPI.",
+  "version": "2.0.0",
+  "description": "Trilium AI Connect \u2014 Goldnat Servio sidecar for Trilium Notes: 23 read tools over the ETAPI \u2014 search, notes and content, tree, labels and relations, revisions, attachments, recent changes. OAuth 2 + PKCE via servio-sidecar-kit; protected notes, #aiHidden branches and everything outside the exposed subtree stay hidden.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["trilium", "notes", "pkm", "knowledge-base", "ai", "mcp", "servio"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "trilium",
+    "notes",
+    "pkm",
+    "knowledge-base",
+    "ai",
+    "mcp",
+    "servio"
+  ],
   "author": "Gold Technology",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/chgold/trilium-ai-connect.git" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chgold/trilium-ai-connect.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  }
 }
